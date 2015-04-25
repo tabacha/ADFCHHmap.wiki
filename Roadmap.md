@@ -10,6 +10,16 @@ Dazu gibt es folgende Features:
 
 Ausbaustufen
 * Ein Typo3 plugin für http://hamburg.adfc.de
+* Ein Tool, ähnlich wie "Frag den Staat" für Radprobleme in Hamburg, Beispiel: 
+** ein Radfahrer macht ein Foto von einem zugewachsenen Radweg 
+** gibt die Daten mit Standort in die Karte ein
+** die Daten werden evtl. durch freiwillige durchgesehen
+** automatisch per Mail Brief oder Fax an die richtige Stelle (Zuordnung über Bezirks/Stadtteilgrenzen) geschickt.
+** Die Behörde antwortet per E-Mail an unseren Server
+** Der Server Archiviert die Antwort und schickt sie weiter an den Radfahrer.
+** Der Radfahrer bewertet die Antwort
+** Andere Radfahrer sehen den Vorgang
+** Politisch aktive Radfahrer können sich die Vorgänge ansehen und sie z.B. zu Forderungen des ADFCs Hamburg machen.
 
 Technologien:
 * Git
