@@ -33,6 +33,8 @@ Technologien:
 Alternativen:
 
 * http://umap.openstreetmap.fr/de/ ist fertig und könnte man ggf. auch irgendwo neu installieren.
+* http://docs.geoserver.org/stable/en/user/
+
 
 Links
 
