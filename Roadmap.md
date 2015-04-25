@@ -26,8 +26,8 @@ Technologien:
 * Nodejs
 * Postgis Datenbank  / Alternative: SpartiaLite
 * Libraries / Werkzeuge, die vermutlich zum Einsatz kommen:
-** Leaflet
-** Bootstrap
+ * Leaflet
+ * Bootstrap
 
 
 Alternativen:
