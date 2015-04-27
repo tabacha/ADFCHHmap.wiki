@@ -25,9 +25,10 @@ Technologien:
 * Git
 * Nodejs
 * Postgis Datenbank  / Alternative: SpartiaLite
-* Libraries / Werkzeuge, die vermutlich zum Einsatz kommen:
- * Leaflet
- * Bootstrap
+* Clientseitige Libraries / Werkzeuge, die vermutlich zum Einsatz kommen:
+ * Leaflet (für Kartendarstellung)
+ * Bootstrap (für moderne und responsive Standard-Designelemente und Formulare)
+ * JQuery (für diverse clientseitige Aktionen und Effekte wie Ein-/Ausblenden von Elementen)
 
 
 Alternativen:
